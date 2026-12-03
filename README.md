@@ -203,6 +203,16 @@ docs/               # 功能说明、验证记录与设计文档
 
 项目许可见 [LICENSE](LICENSE)。第三方词典数据的许可见 [ECDICT 许可](docs/licenses/ECDICT-LICENSE.txt)，音频模型与生成信息见 [音频来源说明](public/audio/README.md)。
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=xckevin%2Fmagic-english-buddy&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xckevin/magic-english-buddy&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=xckevin/magic-english-buddy&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=xckevin/magic-english-buddy&type=date&legend=top-left" />
+ </picture>
+</a>
+
 ---
 
 Made with ❤️ for educational equity
